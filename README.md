@@ -6,6 +6,12 @@ SPATIALCODE leverages **Google’s Gemini 3 AI** to analyze images and descripti
 
 ---
 
+## Demo
+
+[Watch the demo video](https://youtu.be/H3dUY9nDSdI)
+
+---
+
 ## Features
 
 - Upload images or sketches of UI designs.  
@@ -28,8 +34,8 @@ SPATIALCODE is powered by **Gemini 3**, which interprets both visual design and 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Lamrotibsa/hackathon-project.git
-cd hackathon-project
+git clone https://github.com/Liyu-Desta/Devpost_Hackathon_Gemini_3_API_Integration.git
+cd Devpost_Hackathon_Gemini_3_API_Integration
 Set up the backend:
 
 cd backend
